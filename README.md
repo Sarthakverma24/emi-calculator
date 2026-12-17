@@ -4,8 +4,6 @@ A small, accessible loan EMI calculator built as a reusable **React + TypeScript
 Enter a loan amount, interest rate and tenure and it shows the **monthly EMI**, **total interest**,
 **total payment**, a principal-vs-interest chart and a full amortization schedule.
 
-**Live demo:** https://sarthakverma24.github.io/emi-calculator/
-
 ## Features
 
 - **Inputs:** amount, annual interest rate and tenure (years *or* months), each with a text box and a synced slider.
@@ -101,7 +99,7 @@ The maths and validation are framework-free and fully unit-tested; the component
 - **Validation:** every field and boundary, parser edge cases, unit-conversion round trip for all 1–360 months.
 - **Component:** rendering, live recalculation, each error path, accessibility attributes, unit toggle, sliders, reset, `onResult`, schedule.
 
-CI (`.github/workflows/ci.yml`) type-checks, tests and builds on every push; `pages.yml` deploys `dist/` to GitHub Pages from `main`.
+CI (`.github/workflows/ci.yml`) type-checks, tests and builds on every push.
 
 ## Possible next steps
 
